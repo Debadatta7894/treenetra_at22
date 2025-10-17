@@ -723,7 +723,13 @@ s1 = {2,9,5,23,3,1,3,23}
 
 
 
+num = 10
+num1 =1
 
+if num > num1:
+    print("The number is greater than the number")
+else:
+    print("The number is less than the number")
 
 
 
